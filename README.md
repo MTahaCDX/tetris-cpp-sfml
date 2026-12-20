@@ -52,6 +52,6 @@ The game logic and SFML drawing code live in [src/main.cpp](src/main.cpp).
 
 ## Credits
 
-**Muhammad Taha Yousaf** ([MTaha-CDX](https://github.com/MTaha-CDX)) and **M. Ali Abbasi**
+**Muhammad Taha Yousaf** ([MTahaCDX](https://github.com/MTahaCDX))
 
 Built with [SFML](https://www.sfml-dev.org/). This is an independent student project.
