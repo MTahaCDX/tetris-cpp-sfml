@@ -1,0 +1,38 @@
+# Local Visual Studio and editor state
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.VC.db
+
+# Generated output
+build/
+out/
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.lib
+*.dll
+*.tlog
+*.log
+
+# Local SDK, optional assets and player data
+/SFML-*/
+*.ttf
+*.TTF
+*.mp3
+*.ogg
+*.wav
+highscores.txt
+
+# Local documents and archives
+*.docx
+*.zip
+Thumbs.db
+.DS_Store
